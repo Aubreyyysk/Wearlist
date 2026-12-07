@@ -1,0 +1,10 @@
+# Never upload secrets / build output
+.env
+.env*
+!.env.local.example
+node_modules/
+.next/
+.vercel/
+.DS_Store
+# private working notes
+HANDOFF.md

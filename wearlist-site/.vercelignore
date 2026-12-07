@@ -1,0 +1,7 @@
+# 不上传的文件:密钥、依赖、缓存
+.env.local
+.env*.local
+node_modules
+.next
+.vercel
+.DS_Store
